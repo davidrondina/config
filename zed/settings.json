@@ -1,0 +1,241 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+    "inlay_hints": {
+        "show_type_hints": false,
+        "show_value_hints": true
+    },
+    "inline_code_actions": true,
+    "diff_view_style": "split",
+    "document_folding_ranges": "off",
+    "indent_guides": {
+        "coloring": "indent_aware",
+
+        // Rainbow indention
+        "active_line_width": 1,
+        "background_coloring": "indent_aware",
+        "line_width": 1
+    },
+    "hard_tabs": false,
+    "cursor_shape": "bar",
+    "multi_cursor_modifier": "cmd_or_ctrl",
+    "agent_buffer_font_size": 14.0,
+    "agent_ui_font_size": 14.0,
+    "restore_on_startup": "last_workspace",
+    "text_rendering_mode": "platform_default",
+    "hover_popover_enabled": true,
+    "scrollbar": {
+        "axes": {
+            "horizontal": false,
+            "vertical": false
+        },
+        "selected_symbol": true
+    },
+    "formatter": "prettier",
+    "use_on_type_format": true,
+    "proxy": "",
+    "outline_panel": {
+        "folder_icons": true,
+        "file_icons": true,
+        "button": true,
+        "indent_guides": {
+            "show": "always"
+        },
+        "dock": "right"
+    },
+    "collaboration_panel": {
+        "dock": "right"
+    },
+    "git_panel": {
+        "tree_view": true,
+        "dock": "right"
+    },
+    "buffer_line_height": "comfortable",
+    "buffer_font_weight": 400.0,
+    "semantic_tokens": "combined",
+    "agent": {
+        "flexible": false,
+        "sidebar_side": "left",
+        "dock": "left",
+        "profiles": {},
+        "default_profile": "ask",
+        "default_model": {
+            "provider": "opencode",
+            "model": "free/nemotron-3-super-free",
+            "enable_thinking": false
+        },
+        "favorite_models": [],
+        "model_parameters": []
+    },
+    "prettier": {
+        "allowed": true
+    },
+    "colorize_brackets": true,
+    "tasks": {
+        "prefer_lsp": true
+    },
+    "terminal": {
+        "toolbar": {
+            "breadcrumbs": false
+        },
+        "dock": "left",
+        "font_family": "JetBrains Mono",
+        "default_width": 640.0,
+        "shell": {
+            "program": "wsl.exe"
+        }
+    },
+    "sticky_scroll": {
+        "enabled": true
+    },
+    "agent_servers": {
+        "opencode": {
+            "default_config_options": {
+                "effort": "max",
+                "mode": "plan",
+                "model": "opencode/deepseek-v4-flash-free"
+            },
+            "favorite_config_option_values": {
+                "model": [
+                    "opencode/ring-2.6-1t-free",
+                    "opencode/minimax-m2.5-free",
+                    "opencode/deepseek-v4-flash-free"
+                ]
+            },
+            "type": "registry"
+        }
+    },
+    "wsl_connections": [
+        {
+            "distro_name": "FedoraLinux-43",
+            "user": null,
+            "projects": [
+                {
+                    "paths": ["/home/davidrondina/projects/config-files"]
+                },
+                {
+                    "paths": ["/home/davidrondina/projects/learning-tracker"]
+                },
+                {
+                    "paths": ["/home/davidrondina/projects/pept-quiz"]
+                },
+                {
+                    "paths": ["/home/davidrondina/work"]
+                },
+                {
+                    "paths": ["/home/davidrondina/work/Dealer Lion/dealer-lion"]
+                },
+                {
+                    "paths": [
+                        "/home/davidrondina/work/Dealer Lion/dealer-lion-monolith-frontend"
+                    ]
+                }
+            ]
+        }
+    ],
+    "toolbar": {
+        "code_actions": true,
+        "selections_menu": true,
+        "agent_review": true,
+        "quick_actions": false,
+        "breadcrumbs": false
+    },
+    "centered_layout": {
+        "left_padding": 0.2
+    },
+    "tab_bar": {
+        "show_pinned_tabs_in_separate_row": false,
+        "show_tab_bar_buttons": true
+    },
+    "tabs": {
+        "show_close_button": "hover",
+        "close_position": "right",
+        "file_icons": true,
+        "git_status": true
+    },
+    "use_system_window_tabs": false,
+    "bottom_dock_layout": "contained",
+    "status_bar": {
+        "cursor_position_button": true
+    },
+    "project_panel": {
+        "indent_guides": {
+            "show": "never"
+        },
+        "diagnostic_badges": false,
+        "scrollbar": {
+            "horizontal_scroll": false
+        },
+        "auto_fold_dirs": true,
+        "starts_open": true,
+        "auto_reveal_entries": true,
+        "indent_size": 20.0,
+        "git_status": true,
+        "folder_icons": true,
+        "file_icons": true,
+        "hide_root": false,
+        "sticky_scroll": true,
+        "git_status_indicator": true,
+        "bold_folder_labels": false,
+        "dock": "right",
+        "button": true
+    },
+    "title_bar": {
+        "button_layout": "platform_default",
+        "show_user_picture": true,
+        "show_onboarding_banner": true,
+        "show_branch_status_icon": false,
+        "show_user_menu": true,
+        "show_sign_in": true,
+        "show_menus": true,
+        "show_project_items": false,
+        "show_branch_name": true
+    },
+    "ui_font_family": "JetBrains Mono",
+    "session": {
+        "trust_all_worktrees": false
+    },
+    "vim_mode": false,
+    "minimap": {
+        "show": "never",
+        "max_width_columns": 80
+    },
+    "cursor_blink": true,
+    "autosave": {
+        "after_delay": {
+            "milliseconds": 5000
+        }
+    },
+    "buffer_font_fallbacks": [
+        "mononoki",
+        "JetBrains Mono",
+        "Courier New",
+        "monospace"
+    ],
+    "buffer_font_features": {
+        "calt": true // Enable ligatures
+    },
+    "buffer_font_family": "JetBrains Mono",
+    "file_types": {
+        "php": ["*.php"]
+    },
+    "icon_theme": {
+        "mode": "dark",
+        "light": "Zed (Default)",
+        "dark": "Symbols Icon Theme"
+    },
+    "base_keymap": "VSCode",
+    "ui_font_size": 16.0,
+    "buffer_font_size": 14.0,
+    "theme": {
+        "mode": "system",
+        "light": "ultraViolet",
+        "dark": "Min Dark (Custom Blurred)"
+    }
+}

@@ -1,0 +1,7 @@
+id = "min-theme"
+name = "Min Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["phibr0"]
+description = "Added Custom Blurred theme"
+repository = "https://github.com/your-name/my-zed-extension"
